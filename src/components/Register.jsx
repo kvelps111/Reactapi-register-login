@@ -16,9 +16,11 @@ export default function Register() {
       setErrors(err.response?.data?.errors || 'Something went wrong');
     }
   };
+  
 
   return (
     <div>
+      <a href="/login">Login</a>
       <h2>Register</h2>
       <form onSubmit={handleSubmit}>
         <input name="name" placeholder="Name" onChange={handleChange} />

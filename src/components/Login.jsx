@@ -24,6 +24,7 @@ export default function Login() {
 
   return (
     <div>
+      <a href="register">Register</a>
       <h2>Login</h2>
       <form onSubmit={handleSubmit}>
         <input name="email" placeholder="Email" onChange={handleChange} />
